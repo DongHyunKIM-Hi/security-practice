@@ -1,5 +1,8 @@
 package com.example.practice.config;
 
+import com.example.practice.security.JsonAccessDeniedHandler;
+import com.example.practice.security.JsonAuthenticationEntryPoint;
+import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpMethod;
@@ -14,7 +17,11 @@ import org.springframework.security.web.context.SecurityContextRepository;
 
 // 시큐리티를 어떻게 쓸지 정하는 자리입니다.
 @Configuration
+@RequiredArgsConstructor
 public class SecurityConfig {
+
+    private final JsonAuthenticationEntryPoint authenticationEntryPoint;
+    private final JsonAccessDeniedHandler accessDeniedHandler;
 
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
@@ -35,7 +42,13 @@ public class SecurityConfig {
                         // 막아 두면, 로그인하지 않은 요청에서 난 오류(본문 JSON이 틀려 난 400 같은)가 원래 코드 대신 401·403으로 바뀌어 보입니다.
                         .requestMatchers("/error").permitAll()
                         // 나머지(내 정보 보기)는 로그인만 하면 됩니다.
-                        .anyRequest().authenticated());
+                        .anyRequest().authenticated())
+                // 막혔을 때 무엇을 돌려줄지 정합니다. 안 주면 둘 다 403이 됩니다.
+                .exceptionHandling(handling -> handling
+                        // 신원이 없을 때(로그인 안 함) → 401
+                        .authenticationEntryPoint(authenticationEntryPoint)
+                        // 신원은 있는데 권한이 모자랄 때 → 403
+                        .accessDeniedHandler(accessDeniedHandler));
         return http.build();
     }
 
