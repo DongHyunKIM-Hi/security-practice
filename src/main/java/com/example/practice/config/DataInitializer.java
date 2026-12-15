@@ -10,7 +10,7 @@ import org.springframework.boot.CommandLineRunner;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Component;
 
-// 앱을 켤 때마다 비어 있는 메모리 DB 에 실습용 계정과 공지를 넣습니다.
+// 앱을 켤 때마다 비어 있는 메모리 DB에 실습용 계정과 공지를 넣습니다.
 @Component
 @RequiredArgsConstructor
 public class DataInitializer implements CommandLineRunner {

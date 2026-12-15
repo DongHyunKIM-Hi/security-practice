@@ -12,6 +12,8 @@ import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.crypto.factory.PasswordEncoderFactories;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
+import org.springframework.security.web.authentication.session.ChangeSessionIdAuthenticationStrategy;
+import org.springframework.security.web.authentication.session.SessionAuthenticationStrategy;
 import org.springframework.security.web.context.HttpSessionSecurityContextRepository;
 import org.springframework.security.web.context.SecurityContextRepository;
 
@@ -26,7 +28,7 @@ public class SecurityConfig {
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         http
-                // 이 실습은 인증·인가만 보려고 CSRF 보호를 끕니다. curl 로 토큰 없이 바로 보내기 위해서입니다.
+                // 이 실습은 인증·인가만 보려고 CSRF 보호를 끕니다. curl로 CSRF 토큰 없이 바로 보내기 위해서입니다.
                 // 세션 쿠키로 로그인하는 브라우저 서비스라면 〈기억에는 빈틈이 따라옵니다〉에서 다룬 대로 켭니다.
                 .csrf(csrf -> csrf.disable())
                 // 위에서부터 차례로 맞춰 보고, 처음 맞은 규칙 하나만 씁니다.
@@ -66,9 +68,16 @@ public class SecurityConfig {
         return configuration.getAuthenticationManager();
     }
 
-    // 확인한 결과(SecurityContext)를 세션에 넣고 꺼내는 쪽입니다.
+    // 확인한 신원(SecurityContext)을 세션에 넣는 쪽입니다. 다음 요청에서는 시큐리티가 같은 자리에서 꺼냅니다.
     @Bean
     public SecurityContextRepository securityContextRepository() {
         return new HttpSessionSecurityContextRepository();
+    }
+
+    // 로그인에 성공하면 세션 번호를 새로 뽑습니다(세션 고정 방어).
+    // 로그인 전에 쓰던 번호(남이 미리 심어 둔 것일 수 있습니다)를 로그인 뒤에도 쓰지 않게 합니다.
+    @Bean
+    public SessionAuthenticationStrategy sessionAuthenticationStrategy() {
+        return new ChangeSessionIdAuthenticationStrategy();
     }
 }

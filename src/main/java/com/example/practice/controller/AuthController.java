@@ -14,6 +14,7 @@ import org.springframework.security.core.Authentication;
 import org.springframework.security.core.AuthenticationException;
 import org.springframework.security.core.context.SecurityContext;
 import org.springframework.security.core.context.SecurityContextHolder;
+import org.springframework.security.web.authentication.session.SessionAuthenticationStrategy;
 import org.springframework.security.web.context.SecurityContextRepository;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -30,6 +31,7 @@ public class AuthController {
 
     private final AuthenticationManager authenticationManager;
     private final SecurityContextRepository securityContextRepository;
+    private final SessionAuthenticationStrategy sessionAuthenticationStrategy;
 
     @PostMapping("/login")
     public MeResponse login(@RequestBody LoginRequest request,
@@ -38,11 +40,14 @@ public class AuthController {
         Authentication authentication = authenticationManager.authenticate(
                 new UsernamePasswordAuthenticationToken(request.email(), request.password()));
 
-        // 2. 확인한 결과(누구인지, 어떤 권한이 있는지)를 이번 요청에 담고,
+        // 2. 로그인 전에 쓰던 세션이 있으면 번호를 새로 뽑습니다. 옛 번호는 여기서 버려집니다.
+        sessionAuthenticationStrategy.onAuthentication(authentication, httpRequest, httpResponse);
+
+        // 3. 확인한 결과(누구인지, 어떤 권한이 있는지)를 이번 요청에 담고,
         SecurityContext context = SecurityContextHolder.createEmptyContext();
         context.setAuthentication(authentication);
         SecurityContextHolder.setContext(context);
-        // 3. 세션에도 저장합니다. 이 줄을 빼면 다음 요청에서 로그인이 사라집니다.
+        // 4. 세션에도 저장합니다. 이 줄을 빼면 다음 요청에서 로그인이 사라집니다.
         securityContextRepository.saveContext(context, httpRequest, httpResponse);
 
         return MeResponse.from(authentication);
@@ -51,7 +56,7 @@ public class AuthController {
     @PostMapping("/logout")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public void logout(HttpServletRequest httpRequest) {
-        // 세션을 버리면 거기 담아 둔 로그인 결과도 함께 사라집니다.
+        // 세션을 버리면 거기 담아 둔 신원도 함께 사라집니다.
         HttpSession session = httpRequest.getSession(false);
         if (session != null) {
             session.invalidate();

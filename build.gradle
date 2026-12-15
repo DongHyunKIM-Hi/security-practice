@@ -24,6 +24,6 @@ dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-webmvc'
 	compileOnly 'org.projectlombok:lombok'
 	annotationProcessor 'org.projectlombok:lombok'
-	// 설치 없이 앱 안에서 도는 메모리 DB 입니다. 앱을 끄면 데이터도 사라집니다.
+	// 설치 없이 앱 안에서 도는 메모리 DB입니다. 앱을 끄면 데이터도 사라집니다.
 	runtimeOnly 'com.h2database:h2'
 }

@@ -22,6 +22,7 @@ public class MemberUserDetailsService implements UserDetailsService {
         Member member = memberRepository.findByEmail(email)
                 .orElseThrow(() -> new UsernameNotFoundException("회원을 찾을 수 없습니다"));
 
+        // User 는 시큐리티가 준비해 둔 UserDetails 구현입니다. 이메일·비밀번호·권한만 담으면 되므로 따로 클래스를 만들지 않습니다.
         // roles("USER") 는 권한 ROLE_USER 가 됩니다. 설정의 hasRole("ADMIN") 은 ROLE_ADMIN 을 봅니다.
         return User.withUsername(member.getEmail())
                 .password(member.getPassword())
