@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect x="0" y="0" width="1600" height="900" fill="#FFFFFF"/>
+  <text x="80" y="76" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="38" font-weight="700" style="fill:#14171D">다섯 문제가 채우는 자리</text>
+  <text x="80" y="118" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="23" style="fill:#6E7786">파란 상자는 직접 쓸 코드이고, 번호는 그 코드를 쓰는 문제입니다. 회색은 이미 있거나 시큐리티가 해 주는 일입니다</text>
+  <rect x="60" y="150" width="1480" height="375" rx="16" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+  <rect x="60" y="150" width="1480" height="58" rx="16" fill="#EFF6FF" stroke="#2563EB" stroke-width="3"/>
+  <text x="90" y="189" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="25" font-weight="700" style="fill:#1E40AF">로그인 요청  ·  POST /api/auth/login</text>
+  <rect x="90" y="235" width="220" height="130" rx="12" fill="#F6F8FB" stroke="#9AA4B2" stroke-width="2.5"/>
+  <text x="200.0" y="280" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="24" font-weight="700" style="fill:#14171D">보내는 쪽</text>
+  <text x="200.0" y="310" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">이메일·비밀번호를</text>
+  <text x="200.0" y="338" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">JSON으로 보냅니다</text>
+  <rect x="350" y="235" width="290" height="130" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="495.0" y="280" text-anchor="middle" font-family="monospace" font-size="24" font-weight="700" style="fill:#1E40AF">AuthController</text>
+  <text x="495.0" y="310" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">login() 이 시큐리티에게</text>
+  <text x="495.0" y="338" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">확인을 맡깁니다</text>
+  <circle cx="374" cy="235" r="18" style="fill:#2563EB"/>
+  <text x="374" y="242" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="21" font-weight="700" style="fill:#FFFFFF">3</text>
+  <rect x="680" y="235" width="330" height="130" rx="12" fill="#F6F8FB" stroke="#9AA4B2" stroke-width="2.5"/>
+  <text x="845.0" y="279" text-anchor="middle" font-family="monospace" font-size="23" font-weight="700" style="fill:#14171D">AuthenticationManager</text>
+  <text x="845.0" y="309" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">회원을 찾아</text>
+  <text x="845.0" y="337" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">비밀번호를 비교합니다</text>
+  <rect x="1050" y="235" width="210" height="130" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1155.0" y="279" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="23" font-weight="700" style="fill:#1E40AF">세션 번호 새로</text>
+  <text x="1155.0" y="309" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">로그인 전 번호를</text>
+  <text x="1155.0" y="337" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">버립니다</text>
+  <circle cx="1074" cy="235" r="18" style="fill:#2563EB"/>
+  <text x="1074" y="242" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="21" font-weight="700" style="fill:#FFFFFF">5</text>
+  <rect x="1300" y="235" width="210" height="130" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1405.0" y="279" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="23" font-weight="700" style="fill:#1E40AF">세션에 저장</text>
+  <text x="1405.0" y="309" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">응답에</text>
+  <text x="1405.0" y="337" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">JSESSIONID 쿠키</text>
+  <circle cx="1324" cy="235" r="18" style="fill:#2563EB"/>
+  <text x="1324" y="242" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="21" font-weight="700" style="fill:#FFFFFF">3</text>
+  <line x1="316" y1="300" x2="331.0" y2="300.0" stroke="#475569" stroke-width="3"/>
+  <polygon points="344,300 331.0,292.9 331.0,307.1" fill="#475569"/>
+  <line x1="646" y1="300" x2="661.0" y2="300.0" stroke="#475569" stroke-width="3"/>
+  <polygon points="674,300 661.0,292.9 661.0,307.1" fill="#475569"/>
+  <line x1="1016" y1="300" x2="1031.0" y2="300.0" stroke="#475569" stroke-width="3"/>
+  <polygon points="1044,300 1031.0,292.9 1031.0,307.1" fill="#475569"/>
+  <line x1="1266" y1="300" x2="1281.0" y2="300.0" stroke="#475569" stroke-width="3"/>
+  <polygon points="1294,300 1281.0,292.9 1281.0,307.1" fill="#475569"/>
+  <line x1="845" y1="373" x2="845.0" y2="391.0" stroke="#475569" stroke-width="3"/>
+  <polygon points="845,404 852.1,391.0 837.9,391.0" fill="#475569"/>
+  <rect x="680" y="410" width="330" height="95" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="845.0" y="451" text-anchor="middle" font-family="monospace" font-size="21" font-weight="700" style="fill:#1E40AF">MemberUserDetailsService</text>
+  <text x="845.0" y="480" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="18" style="fill:#14171D">이메일로 member 테이블에서 찾습니다</text>
+  <circle cx="704" cy="410" r="18" style="fill:#2563EB"/>
+  <text x="704" y="417" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="21" font-weight="700" style="fill:#FFFFFF">2</text>
+  <text x="495" y="410" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="18" style="fill:#6E7786">틀리면 401 LOGIN_FAILED</text>
+  <rect x="60" y="550" width="1480" height="330" rx="16" fill="#FFFFFF" stroke="#16A34A" stroke-width="3"/>
+  <rect x="60" y="550" width="1480" height="58" rx="16" fill="#F0FDF4" stroke="#16A34A" stroke-width="3"/>
+  <text x="90" y="589" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="25" font-weight="700" style="fill:#166534">그다음 요청  ·  쿠키 JSESSIONID 를 싣고</text>
+  <rect x="90" y="625" width="220" height="120" rx="12" fill="#F6F8FB" stroke="#9AA4B2" stroke-width="2.5"/>
+  <text x="200.0" y="665" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="24" font-weight="700" style="fill:#14171D">보내는 쪽</text>
+  <text x="200.0" y="695" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">저장해 둔 쿠키를</text>
+  <text x="200.0" y="723" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">실어 보냅니다</text>
+  <rect x="350" y="625" width="290" height="120" rx="12" fill="#F6F8FB" stroke="#9AA4B2" stroke-width="2.5"/>
+  <text x="495.0" y="665" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="24" font-weight="700" style="fill:#14171D">세션에서 꺼냄</text>
+  <text x="495.0" y="695" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">쿠키의 번호로</text>
+  <text x="495.0" y="723" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">신원을 찾습니다</text>
+  <rect x="680" y="625" width="330" height="120" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="845.0" y="665" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="24" font-weight="700" style="fill:#1E40AF">경로 규칙</text>
+  <text x="845.0" y="695" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">SecurityConfig 의 규칙과</text>
+  <text x="845.0" y="723" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">맞춰 봅니다</text>
+  <circle cx="704" cy="625" r="18" style="fill:#2563EB"/>
+  <text x="704" y="632" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="21" font-weight="700" style="fill:#FFFFFF">1</text>
+  <rect x="1050" y="625" width="460" height="120" rx="12" fill="#F6F8FB" stroke="#9AA4B2" stroke-width="2.5"/>
+  <text x="1280.0" y="679" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="24" font-weight="700" style="fill:#14171D">컨트롤러</text>
+  <text x="1280.0" y="709" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">허락된 요청만 여기까지 옵니다</text>
+  <line x1="316" y1="685" x2="331.0" y2="685.0" stroke="#475569" stroke-width="3"/>
+  <polygon points="344,685 331.0,677.9 331.0,692.1" fill="#475569"/>
+  <line x1="646" y1="685" x2="661.0" y2="685.0" stroke="#475569" stroke-width="3"/>
+  <polygon points="674,685 661.0,677.9 661.0,692.1" fill="#475569"/>
+  <line x1="1016" y1="685" x2="1031.0" y2="685.0" stroke="#16A34A" stroke-width="3"/>
+  <polygon points="1044,685 1031.0,677.9 1031.0,692.1" fill="#16A34A"/>
+  <text x="1030" y="671" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="17" font-weight="700" style="fill:#166534">허락</text>
+  <line x1="845" y1="751" x2="845.0" y2="771.0" stroke="#DC2626" stroke-width="3"/>
+  <polygon points="845,784 852.1,771.0 837.9,771.0" fill="#DC2626"/>
+  <text x="862" y="774" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="17" font-weight="700" style="fill:#B3261E">막힘</text>
+  <rect x="680" y="790" width="330" height="75" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="845.0" y="821" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="21" font-weight="700" style="fill:#1E40AF">401 · 403 처리기</text>
+  <text x="845.0" y="849" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="17" style="fill:#14171D">로그인 안 함 401, 권한 없음 403</text>
+  <circle cx="704" cy="790" r="18" style="fill:#2563EB"/>
+  <text x="704" y="797" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="21" font-weight="700" style="fill:#FFFFFF">4</text>
+  <rect x="1050" y="790" width="460" height="75" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1280.0" y="821" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="21" font-weight="700" style="fill:#1E40AF">로그아웃</text>
+  <text x="1280.0" y="849" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="17" style="fill:#14171D">세션을 버려 신원도 함께 지웁니다</text>
+  <circle cx="1074" cy="790" r="18" style="fill:#2563EB"/>
+  <text x="1074" y="797" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="21" font-weight="700" style="fill:#FFFFFF">5</text>
+</svg>

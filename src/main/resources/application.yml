@@ -2,8 +2,14 @@ spring:
   application:
     name: security-practice
 
+  datasource:
+    url: jdbc:postgresql://localhost:5432/security_practice
+    username: postgres
+    # 본인 PostgreSQL 비밀번호가 다르면 이 줄을 고칩니다.
+    password: postgres
+
   jpa:
     hibernate:
-      # 앱을 켤 때마다 메모리 DB에 테이블을 새로 만듭니다. 실습 결과를 매번 같게 맞추기 위해서입니다.
+      # 앱을 켤 때마다 테이블을 지우고 새로 만듭니다. 실습 결과를 매번 같게 맞추기 위해서입니다.
       ddl-auto: create
     open-in-view: false
