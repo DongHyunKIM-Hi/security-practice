@@ -3,10 +3,14 @@ package com.example.practice.config;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpMethod;
+import org.springframework.security.authentication.AuthenticationManager;
+import org.springframework.security.config.annotation.authentication.configuration.AuthenticationConfiguration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.crypto.factory.PasswordEncoderFactories;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
+import org.springframework.security.web.context.HttpSessionSecurityContextRepository;
+import org.springframework.security.web.context.SecurityContextRepository;
 
 // 시큐리티를 어떻게 쓸지 정하는 자리입니다.
 @Configuration
@@ -40,5 +44,18 @@ public class SecurityConfig {
     @Bean
     public PasswordEncoder passwordEncoder() {
         return PasswordEncoderFactories.createDelegatingPasswordEncoder();
+    }
+
+    // 로그인할 때 "이 이메일과 비밀번호가 맞는가"를 물어볼 상대입니다.
+    // 안에서 MemberUserDetailsService 로 회원을 찾고, PasswordEncoder 로 비밀번호를 비교합니다.
+    @Bean
+    public AuthenticationManager authenticationManager(AuthenticationConfiguration configuration) throws Exception {
+        return configuration.getAuthenticationManager();
+    }
+
+    // 확인한 신원(SecurityContext)을 세션에 넣는 쪽입니다. 다음 요청에서는 시큐리티가 같은 자리에서 꺼냅니다.
+    @Bean
+    public SecurityContextRepository securityContextRepository() {
+        return new HttpSessionSecurityContextRepository();
     }
 }
