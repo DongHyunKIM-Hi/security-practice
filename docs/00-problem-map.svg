@@ -15,10 +15,12 @@
   <text x="495.0" y="338" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">확인을 맡깁니다</text>
   <circle cx="374" cy="235" r="18" style="fill:#2563EB"/>
   <text x="374" y="242" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="21" font-weight="700" style="fill:#FFFFFF">3</text>
-  <rect x="680" y="235" width="330" height="130" rx="12" fill="#F6F8FB" stroke="#9AA4B2" stroke-width="2.5"/>
-  <text x="845.0" y="279" text-anchor="middle" font-family="monospace" font-size="23" font-weight="700" style="fill:#14171D">AuthenticationManager</text>
-  <text x="845.0" y="309" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">회원을 찾아</text>
-  <text x="845.0" y="337" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">비밀번호를 비교합니다</text>
+  <rect x="680" y="235" width="330" height="130" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="845.0" y="279" text-anchor="middle" font-family="monospace" font-size="23" font-weight="700" style="fill:#1E40AF">AuthenticationManager</text>
+  <text x="845.0" y="309" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">빈은 직접 등록하고,</text>
+  <text x="845.0" y="337" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">비교는 시큐리티가 합니다</text>
+  <circle cx="704" cy="235" r="18" style="fill:#2563EB"/>
+  <text x="704" y="242" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="21" font-weight="700" style="fill:#FFFFFF">3</text>
   <rect x="1050" y="235" width="210" height="130" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
   <text x="1155.0" y="279" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="23" font-weight="700" style="fill:#1E40AF">세션 번호 새로</text>
   <text x="1155.0" y="309" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="19" style="fill:#14171D">로그인 전 번호를</text>
